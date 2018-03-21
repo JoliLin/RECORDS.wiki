@@ -9,6 +9,7 @@ Hierarchical Attention Networks for Document Classification
 
 Convolutional Neural Networks for Sentence Classification
 
+A C-LSTM Neural Network for Text Classification
 
 dataset
 ------------------------------
