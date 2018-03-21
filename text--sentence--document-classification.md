@@ -12,6 +12,9 @@ Convolutional Neural Networks for Sentence Classification
 dataset
 ------------------------------
 yahoo_answers
+
 sogou_news
+
 dbpedia
+
 amazon_review
